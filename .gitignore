@@ -1,0 +1,9 @@
+__pycache__/
+broker_pb2.py
+broker_pb2_grpc.py
+/data/
+/test_data/
+*.log
+*.tmp
+.venv/
+.DS_Store
